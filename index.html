@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>Lic. Fiorela Caffarenghi | Nutrición Ejecutiva</title>
-    <meta name="description" content="Nutrición antiinflamatoria, salud intestinal y rendimiento mental para CEOs y directores. Consultorio en Palermo y modalidad online.">
+    <meta name="description" content="Nutrición antiinflamatoria, salud intestinal y rendimiento mental para CEOs y directores.">
     
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -16,112 +16,95 @@
         :root { --crema: #EFECE4; --oliva: #9AA189; --oliva-med: #6F7858; --bosque: #2F3E2E; --espresso: #2B2118; --cobre: #C8B89A; }
         html, body { overflow-x: hidden; background-color: var(--crema); color: var(--espresso); font-family: 'Inter', sans-serif; }
         h1, h2, h3 { font-family: 'Fraunces', serif; }
-        .bg-olive { background: linear-gradient(135deg, var(--oliva) 0%, var(--oliva-med) 100%); }
-        .rounded-3xl { border-radius: 28px; }
+        
+        .section-container { position: relative; overflow: hidden; }
+        .layer-bg { position: relative; z-index: 1; }
+        .layer-float { position: absolute; top: 10%; right: 5%; z-index: 2; pointer-events: none; transition: transform 0.5s ease-out; will-change: transform; }
+        
+        @keyframes float { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-20px) rotate(2deg); } }
+        .float-anim { animation: float 6s ease-in-out infinite; }
+        
         .btn-pill { border-radius: 50px; }
-        
-        .fade-in { opacity: 0; transform: translateY(30px); transition: all 1s cubic-bezier(0.22, 1, 0.36, 1); }
-        .fade-in.is-visible { opacity: 1; transform: translateY(0); }
-        
-        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-        .animate-scroll { animation: marquee 30s linear infinite; }
-        .animate-scroll:hover { animation-play-state: paused; }
+        .rounded-3xl { border-radius: 28px; }
     </style>
 </head>
 <body>
 
     <!-- Hero -->
-    <header class="p-3 md:p-6">
-        <div class="bg-olive text-[#F5F2EB] p-8 md:p-16 rounded-3xl overflow-hidden relative">
-            <div class="relative z-10 flex flex-col md:flex-row justify-between items-start mb-8 gap-4">
-                <p class="font-medium text-xs tracking-[0.2em] uppercase opacity-90">Lic. Fiorela Caffarenghi · UBA | MN 11746</p>
-                <div class="flex flex-col items-start md:items-end gap-1">
-                    <span class="text-sm font-medium">Online · Palermo (Av. Santa Fe 3288)</span>
-                    <a href="https://wa.me/5491127136425" class="underline underline-offset-4 text-sm hover:text-white">11-2713-6425</a>
-                </div>
-            </div>
-            
-            <div class="max-w-3xl relative z-10">
-                <h1 class="text-[2.6rem] md:text-[4.2rem] leading-[1.06] font-semibold mb-6">Claridad mental y energía para tu alto rendimiento.</h1>
-                <p class="text-lg opacity-90 mb-10 max-w-lg">Nutrición antiinflamatoria y salud intestinal diseñada para el ritmo real de un ejecutivo. Soluciones prácticas para una agenda sin pausas.</p>
+    <section class="section-container p-3 md:p-6">
+        <div class="layer-bg bg-gradient-to-br from-[#9AA189] to-[#6F7858] text-[#F5F2EB] p-8 md:p-16 rounded-3xl min-h-[80vh] flex flex-col justify-center">
+            <div class="max-w-3xl">
+                <p class="font-medium text-xs tracking-[0.2em] uppercase opacity-90 mb-6">Lic. Fiorela Caffarenghi · UBA | MN 11746</p>
+                <h1 class="text-[2.6rem] md:text-[5rem] leading-[1.06] font-semibold mb-8">Nutrición para el alto rendimiento ejecutivo.</h1>
+                <p class="text-lg opacity-90 mb-10 max-w-lg">Energía sostenida, claridad mental y salud intestinal. Protocolos antiinflamatorios diseñados para tu agenda real.</p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="https://wa.me/5491127136425" class="px-8 py-4 bg-white text-var(--espresso) btn-pill font-bold text-sm hover:scale-105 transition-transform text-[#2B2118]">Agendar Consulta</a>
-                    <a href="https://linktr.ee/fiorela.nutricion" class="px-8 py-4 border border-white/30 btn-pill text-sm hover:bg-white/10 transition-colors">Ver Recursos</a>
+                    <a href="https://wa.me/5491127136425" class="px-8 py-4 bg-white text-[#2B2118] btn-pill font-bold text-sm hover:scale-105 transition-transform">Agendar Consulta</a>
+                    <a href="https://linktr.ee/fiorela.nutricion" class="px-8 py-4 border border-white/30 btn-pill text-sm">Ver Recursos</a>
                 </div>
             </div>
         </div>
-    </header>
+        <div class="layer-float float-anim hidden md:block w-80">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=400" class="rounded-3xl shadow-2xl opacity-90" alt="Alimento">
+        </div>
+    </section>
 
-    <!-- Sección 2: El impacto -->
-    <section class="py-16 md:py-24 px-5 fade-in">
-        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-            <div class="rounded-3xl overflow-hidden h-[400px]">
-                <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&q=80&w=800" alt="Alimentación consciente" class="w-full h-full object-cover">
-            </div>
-            <div class="space-y-6">
-                <h2 class="text-4xl md:text-5xl font-semibold leading-tight">El costo oculto de un ritmo constante.</h2>
-                <div class="space-y-4 text-lg opacity-80 leading-relaxed">
-                    <p>La inflamación de bajo grado y el desequilibrio intestinal no son casualidad. Son el resultado de una agenda que ignora la biología: estrés, comidas irregulares y viajes constantes.</p>
-                    <p>Cuando tu digestión se altera, tu claridad mental disminuye y el rendimiento cae. Mi enfoque no es una dieta, es un protocolo antiinflamatorio adaptable para quien no tiene tiempo que perder.</p>
-                </div>
+    <!-- Impacto -->
+    <section class="section-container py-20 px-6">
+        <div class="layer-bg max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <h2 class="text-4xl md:text-5xl font-semibold leading-tight">El costo de la alta exigencia.</h2>
+            <div class="space-y-6 text-lg opacity-80 leading-relaxed">
+                <p>Inflamación, viajes constantes y reuniones: tu microbiota y tu energía son los primeros en pagar el precio. La rigidez no es la solución, la adaptabilidad sí.</p>
+                <p>Diseño estrategias para que tu nutrición sea un activo, no una preocupación. Claridad mental para tu jornada sin dietas extremas.</p>
             </div>
         </div>
     </section>
 
-    <!-- Sección 3: Pilares -->
-    <section class="py-16 px-5 max-w-7xl mx-auto">
-        <div class="grid md:grid-cols-3 gap-6">
-            <div class="bg-[#F7F5F0] border border-[#2F3E2E]/10 p-6 rounded-3xl fade-in">
-                <div class="h-48 rounded-2xl overflow-hidden mb-6"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=600" alt="Microbiota" class="w-full h-full object-cover"></div>
-                <h3 class="text-2xl mb-3">Salud Intestinal</h3>
-                <p class="text-sm opacity-80 mb-6 leading-relaxed">Microbiota equilibrada para eliminar la pesadez y estabilizar tu energía durante toda la jornada.</p>
-                <a href="https://wa.me/5491127136425" class="text-sm font-bold border-b border-[#2B2118]">Empezar ahora →</a>
+    <!-- Pilares -->
+    <section class="section-container py-12 px-6">
+        <div class="layer-bg max-w-7xl mx-auto grid md:grid-cols-3 gap-6">
+            <div class="bg-[#F7F5F0] border border-[#2F3E2E]/10 p-8 rounded-3xl">
+                <h3 class="text-3xl mb-4">Salud Intestinal</h3>
+                <p class="text-sm opacity-80 mb-6">Equilibrio de microbiota para reducir distensión y potenciar tu foco mental.</p>
+                <a href="https://wa.me/5491127136425" class="text-sm font-bold underline underline-offset-4">Empezar →</a>
             </div>
-            <div class="bg-[#F7F5F0] border border-[#2F3E2E]/10 p-6 rounded-3xl fade-in">
-                <div class="h-48 rounded-2xl overflow-hidden mb-6"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=600" alt="Antiinflamatorio" class="w-full h-full object-cover"></div>
-                <h3 class="text-2xl mb-3">Nutrición Antiinflamatoria</h3>
-                <p class="text-sm opacity-80 mb-6 leading-relaxed">Protocolos que protegen tu rendimiento cognitivo y recuperación física ante el estrés ejecutivo.</p>
-                <a href="https://wa.me/5491127136425" class="text-sm font-bold border-b border-[#2B2118]">Ver estrategia →</a>
+            <div class="bg-[#F7F5F0] border border-[#2F3E2E]/10 p-8 rounded-3xl">
+                <h3 class="text-3xl mb-4">Nutrición Antiinflamatoria</h3>
+                <p class="text-sm opacity-80 mb-6">Protocolos para mantener energía estable incluso en viajes o jornadas extensas.</p>
+                <a href="https://wa.me/5491127136425" class="text-sm font-bold underline underline-offset-4">Ver estrategia →</a>
             </div>
-            <div class="bg-[#F7F5F0] border border-[#2F3E2E]/10 p-6 rounded-3xl fade-in">
-                <div class="h-48 rounded-2xl overflow-hidden mb-6"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&q=80&w=600" alt="Agenda" class="w-full h-full object-cover"></div>
-                <h3 class="text-2xl mb-3">Ejecución Real</h3>
-                <p class="text-sm opacity-80 mb-6 leading-relaxed">Modalidad presencial (Palermo) u online para CABA/Zona Norte. (Consulta beneficios para afiliados Medifé).</p>
-                <a href="https://wa.me/5491127136425" class="text-sm font-bold border-b border-[#2B2118]">Agendar turno →</a>
+            <div class="bg-[#F7F5F0] border border-[#2F3E2E]/10 p-8 rounded-3xl">
+                <h3 class="text-3xl mb-4">Ejecución Real</h3>
+                <p class="text-sm opacity-80 mb-6">Presencial en Palermo o Online. Afiliados a Medifé pueden consultar opciones.</p>
+                <a href="https://wa.me/5491127136425" class="text-sm font-bold underline underline-offset-4">Reservar →</a>
             </div>
         </div>
     </section>
 
-    <!-- Sección 4: Cierre -->
-    <footer class="bg-[#2B2118] text-[#F5F2EB] rounded-t-3xl mt-16 overflow-hidden">
-        <div class="py-12 border-b border-white/10">
-            <div class="flex whitespace-nowrap animate-scroll space-x-12 opacity-50 font-medium text-sm">
-                <span>Microbiota equilibrada</span><span>Nutrición ejecutiva</span><span>Rendimiento mental</span><span>Salud antiinflamatoria</span><span>Gestión de energía</span><span>Claridad cognitiva</span>
-            </div>
-        </div>
-        <div class="max-w-5xl mx-auto px-8 py-20">
+    <!-- Cierre -->
+    <footer class="section-container bg-[#2B2118] text-[#F5F2EB] rounded-t-3xl mt-20">
+        <div class="layer-bg max-w-5xl mx-auto px-8 py-20">
             <div class="grid md:grid-cols-2 gap-16 mb-16">
                 <div>
-                    <h2 class="text-4xl font-semibold mb-6">¿Dudas sobre cómo empezar?</h2>
-                    <p class="opacity-70 mb-8 leading-relaxed">"No tengo tiempo" y "Ya probé todo" son las objeciones más comunes. Mi metodología elimina la fricción: soluciones directas para tu realidad.</p>
-                    <a href="https://wa.me/5491127136425" class="inline-block px-8 py-4 bg-[#C8B89A] text-[#2B2118] btn-pill font-bold text-sm">WhatsApp directo</a>
+                    <h2 class="text-4xl font-semibold mb-6">¿Tiempo limitado?</h2>
+                    <p class="opacity-70 mb-8 leading-relaxed">Mi enfoque es práctico. Sin horas en la cocina, solo soluciones para tu rendimiento ejecutivo.</p>
+                    <a href="https://wa.me/5491127136425" class="inline-block px-8 py-4 bg-[#C8B89A] text-[#2B2118] btn-pill font-bold text-sm">WhatsApp 11-2713-6425</a>
                 </div>
-                <div class="space-y-4">
+                <div class="text-sm space-y-3 opacity-70">
                     <p>Av. Santa Fe 3288, Palermo</p>
                     <p>Modalidad Online y Presencial</p>
-                    <a href="https://www.instagram.com/fiorela.nutricion/" class="block opacity-70 hover:opacity-100">@fiorela.nutricion</a>
-                    <a href="https://linktr.ee/fiorela.nutricion" class="block opacity-70 hover:opacity-100">Linktree Recursos</a>
+                    <a href="https://www.instagram.com/fiorela.nutricion/" class="block hover:text-white">@fiorela.nutricion</a>
                 </div>
             </div>
-            <p class="text-xs opacity-40 text-center">© 2026 Lic. Fiorela Caffarenghi · Nutrición Ejecutiva.</p>
+            <p class="text-xs opacity-40 text-center">© 2026 Lic. Fiorela Caffarenghi.</p>
         </div>
     </footer>
 
     <script>
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('is-visible'); });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        window.addEventListener('scroll', () => {
+            const floaters = document.querySelectorAll('.layer-float');
+            const scrolled = window.pageYOffset;
+            floaters.forEach(f => f.style.transform = `translateY(${scrolled * 0.2}px)`);
+        }, { passive: true });
     </script>
 </body>
 </html>
