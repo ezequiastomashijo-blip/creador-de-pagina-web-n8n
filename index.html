@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nutrición Ejecutiva | Optimización Biológica para CEOs y Directores</title>
-    <meta name="description" content="Nutrición deportiva y optimización biológica a medida para ejecutivos. Rendimiento físico y mental con rigor científico ISAK 2.">
+    <title>Lic. Fiorela Caffarenghi | Nutrición Ejecutiva de Alto Rendimiento</title>
+    <meta name="description" content="Nutrición antiinflamatoria, salud intestinal y rendimiento mental para CEOs y directores. Consultorio en Palermo y modalidad online.">
     
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
@@ -13,95 +13,101 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-XXXXXXXXXX');
-      function trackCTA(label) {
-        gtag('event', 'click_cta', { 'event_category': 'conversion', 'event_label': label });
-      }
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
-                    colors: {
-                        navy: { 900: '#0f172a', 800: '#1e293b' },
-                        accent: '#c5a059'
-                    }
-                }
-            }
-        }
-    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
     <style>
-        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
-        .is-visible { opacity: 1; transform: translateY(0); }
+        body { font-family: 'Inter', sans-serif; background-color: #FDFBF7; color: #1A1A1A; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .bg-olive { background-color: #6B7B68; }
+        .bg-espresso { background-color: #3D3530; }
+        .text-balance { text-wrap: balance; }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .fade-in.is-visible { opacity: 1; transform: translateY(0); }
     </style>
 </head>
-<body class="bg-white text-navy-900 antialiased">
+<body>
 
-    <!-- Navbar -->
-    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-neutral-100">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-            <span class="text-xl font-bold tracking-tighter text-navy-900">NUTRICIÓN EJECUTIVA</span>
-            <a href="#contacto" onclick="trackCTA('nav_top')" class="bg-navy-900 text-white px-6 py-2.5 text-sm font-medium hover:bg-navy-800 transition-all active:scale-[0.98]">Agendar Evaluación</a>
+    <!-- Hero Section -->
+    <header class="min-h-screen flex flex-col justify-center items-center px-6 py-20 bg-olive text-white">
+        <div class="max-w-4xl text-center space-y-8 animate-fade-in">
+            <span class="uppercase tracking-widest text-sm opacity-80 font-medium">Nutrición Ejecutiva Profesional</span>
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-balance leading-[1.1]">Energía, claridad mental y salud intestinal para líderes.</h1>
+            <p class="text-xl md:text-2xl opacity-90 max-w-2xl mx-auto font-light">Estrategias de nutrición antiinflamatoria diseñadas para una agenda de alto impacto. Consultorio en Palermo y atención online.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center pt-6">
+                <a href="https://wa.me/5491127136425" class="bg-white text-olive px-8 py-4 rounded-sm font-semibold hover:bg-opacity-90 transition-all active:scale-[0.98]">Agendar Consulta</a>
+                <a href="https://linktr.ee/fiorela.nutricion" class="border border-white/30 px-8 py-4 rounded-sm font-semibold hover:bg-white/10 transition-all">Ver Recursos</a>
+            </div>
+            <div class="pt-8 text-sm opacity-70">
+                <p>Lic. Fiorela Caffarenghi | UBA | MN 11746</p>
+                <p>Presencial: Av. Santa Fe 3288, Palermo</p>
+            </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero -->
-    <section class="pt-32 pb-24 px-6">
-        <div class="max-w-4xl mx-auto text-center">
-            <h1 class="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1] mb-8 text-balance">Tu energía y claridad mental son tu principal ventaja competitiva.</h1>
-            <p class="text-xl md:text-2xl text-neutral-600 mb-12 max-w-2xl mx-auto text-pretty">Nutrición deportiva y optimización biológica a medida para CEOs, founders y directores. Rigor técnico con evaluaciones ISAK 2 y planes trimestrales diseñados para agendas de alta exigencia.</p>
-            <a href="#contacto" onclick="trackCTA('hero_cta')" class="inline-block bg-accent text-white px-10 py-4 font-semibold hover:bg-yellow-700 transition-all hover:-translate-y-0.5 active:scale-[0.98]">Solicitar Evaluación Ejecutiva</a>
-        </div>
-    </section>
-
-    <!-- Problemas -->
-    <section class="py-24 bg-neutral-50">
-        <div class="max-w-5xl mx-auto px-6">
-            <h2 class="text-3xl font-bold mb-16 text-center">El costo invisible de la alta exigencia</h2>
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="p-8 bg-white border border-neutral-200 shadow-sm"><h3 class="font-bold mb-3 text-lg">Fatiga Crónica</h3><p class="text-neutral-600">Altibajos de energía que comprometen tu capacidad de toma de decisiones en momentos críticos.</p></div>
-                <div class="p-8 bg-white border border-neutral-200 shadow-sm"><h3 class="font-bold mb-3 text-lg">Entorno de Alta Fricción</h3><p class="text-neutral-600">Viajes, almuerzos de negocios constantes y jornadas que impiden seguir protocolos genéricos.</p></div>
-                <div class="p-8 bg-white border border-neutral-200 shadow-sm"><h3 class="font-bold mb-3 text-lg">Deterioro Físico</h3><p class="text-neutral-600">Acumulación de grasa abdominal y pérdida de masa muscular, pese al esfuerzo deportivo irregular.</p></div>
+    <!-- Section 2: El impacto real -->
+    <section class="py-24 px-6 max-w-5xl mx-auto fade-in">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Cuando el rendimiento es la prioridad, tu cuerpo no puede ser el cuello de botella.</h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <p class="text-lg text-gray-700 leading-relaxed">El estrés constante, las comidas de trabajo y los viajes no son solo "parte del ritmo". Para el sistema digestivo y la microbiota, son factores que disparan la inflamación de bajo grado, afectando directamente tu capacidad cognitiva, tu sueño y tu recuperación física.</p>
+                <p class="text-lg text-gray-700 leading-relaxed">Las dietas genéricas fracasan porque no consideran la realidad del ejecutivo. Mi enfoque elimina la fricción: protocolos adaptables que protegen tu salud intestinal mientras mantienes el alto rendimiento necesario para tu posición.</p>
+            </div>
+            <div class="bg-neutral-200 aspect-video rounded-sm overflow-hidden shadow-xl">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" alt="Ejecutiva trabajando" class="object-cover w-full h-full opacity-80">
             </div>
         </div>
     </section>
 
-    <!-- Metodología -->
-    <section class="py-24 px-6">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-4xl font-bold mb-12">Rigor técnico aplicado a tu agenda</h2>
-            <div class="prose prose-lg text-neutral-700">
-                <p class="mb-6">No ofrecemos "dietas". Diseñamos protocolos de optimización biológica. Entendemos que tu nutrición debe ser una herramienta de rendimiento, no un obstáculo operativo.</p>
-                <ul class="space-y-4">
-                    <li><strong>Evaluaciones antropométricas ISAK 2:</strong> Datos precisos para medir progresos reales en composición corporal.</li>
-                    <li><strong>Estrategia de suplementación:</strong> Protocolos enfocados en cognición, enfoque y recuperación acelerada.</li>
-                    <li><strong>Adaptabilidad Ejecutiva:</strong> Pautas para comer fuera, navegar eventos sociales y mantener el rendimiento en viajes sin fricción.</li>
-                </ul>
+    <!-- Section 3: Metodología -->
+    <section class="py-24 bg-[#F1EDE9] px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-sm shadow-sm fade-in">
+                <h3 class="text-xl font-bold mb-4">Salud Intestinal y Microbiota</h3>
+                <p class="text-gray-600 mb-6">Restablecemos el equilibrio interno para optimizar la síntesis de neurotransmisores esenciales para el foco y la resiliencia ante el estrés.</p>
+                <a href="https://wa.me/5491127136425" class="text-olive font-bold border-b border-olive">Saber más →</a>
+            </div>
+            <div class="bg-white p-8 rounded-sm shadow-sm fade-in">
+                <h3 class="text-xl font-bold mb-4">Nutrición Antiinflamatoria</h3>
+                <p class="text-gray-600 mb-6">Un sistema práctico para comer en la oficina, restaurantes o viajes sin sacrificar resultados. Menús que se integran a tu vida, no al revés.</p>
+                <a href="https://wa.me/5491127136425" class="text-olive font-bold border-b border-olive">Saber más →</a>
+            </div>
+            <div class="bg-white p-8 rounded-sm shadow-sm fade-in">
+                <h3 class="text-xl font-bold mb-4">Seguimiento Adaptable</h3>
+                <p class="text-gray-600 mb-6">Atención presencial en Palermo o seguimiento online. Un acompañamiento cercano que entiende los tiempos de un directivo.</p>
+                <a href="https://wa.me/5491127136425" class="text-olive font-bold border-b border-olive">Saber más →</a>
             </div>
         </div>
     </section>
 
-    <!-- Contacto -->
-    <section id="contacto" class="py-24 bg-navy-900 text-white px-6">
-        <div class="max-w-2xl mx-auto text-center">
-            <h2 class="text-4xl font-bold mb-8">¿Listo para optimizar tu rendimiento?</h2>
-            <p class="text-lg text-neutral-300 mb-10">Agenda una sesión diagnóstica privada. Evaluaremos tus objetivos y determinaremos si nuestro método es el paso necesario para tu próxima fase de resultados.</p>
-            <a href="https://calendly.com/tu-link-aqui" onclick="trackCTA('final_cta')" class="inline-block bg-accent text-white px-10 py-4 font-semibold hover:bg-yellow-700 transition-all hover:-translate-y-0.5 active:scale-[0.98]">Agendar Sesión de Diagnóstico</a>
+    <!-- Section 4: Footer / Contacto -->
+    <footer class="bg-espresso text-white py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <h2 class="text-3xl font-bold">Agenda tu primera sesión</h2>
+            <p class="opacity-80">La salud de alto rendimiento es una inversión, no un gasto.</p>
+            <div class="space-y-4">
+                <p class="text-lg">WhatsApp: <a href="https://wa.me/5491127136425" class="underline">11-2713-6425</a></p>
+                <p class="text-lg">Instagram: <a href="https://www.instagram.com/fiorela.nutricion/" class="underline">@fiorela.nutricion</a></p>
+                <p class="text-sm opacity-60">Consultorio: Av. Santa Fe 3288, Palermo (frente al Shopping Alto Palermo)</p>
+                <p class="text-xs mt-4">Afiliados a Medifé: Consultar opciones disponibles.</p>
+            </div>
+            <div class="pt-12 border-t border-white/10 text-sm opacity-50">
+                &copy; 2026 Lic. Fiorela Caffarenghi. Todos los derechos reservados.
+            </div>
         </div>
-    </section>
-
-    <footer class="py-12 text-center text-sm text-neutral-500">
-        © 2024 Nutrición Ejecutiva. Todos los derechos reservados.
     </footer>
 
     <script>
+        // Animación al scroll
         const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('is-visible'); });
-        });
-        document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('is-visible');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
     </script>
 </body>
 </html>
