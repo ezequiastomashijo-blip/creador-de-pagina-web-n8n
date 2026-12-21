@@ -17,7 +17,6 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
 
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 
@@ -38,10 +37,8 @@
         .btn-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(47, 62, 46, 0.2); }
         .btn-cta:active { transform: scale(0.98); }
         
-        .card-rounded { background-color: #F7F5F0; border-radius: 34px; border: 1px solid rgba(0,0,0,0.05); transition: all 0.3s ease-out; }
-        .card-rounded:hover { transform: translateY(-4px); border-color: rgba(154, 161, 137, 0.4); }
-
-        .img-fallback { background-color: var(--verde-oliva); display: flex; align-items: center; justify-content: center; }
+        .card-rounded { background-color: #F7F5F0; border-radius: 34px; border: 1px solid rgba(0,0,0,0.05); }
+        .img-container { overflow: hidden; background-color: var(--verde-oliva); }
 
         @media (prefers-reduced-motion: reduce) {
             * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
@@ -58,24 +55,24 @@
     <main>
         <section class="bg-[#9AA189] min-h-screen flex flex-col justify-center px-6 pt-24 pb-12 text-[#F5F2EB]">
             <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
-                <div class="hero-content space-y-8">
+                <div class="space-y-8">
                     <p class="text-sm uppercase tracking-[0.2em] opacity-80">UBA | MN 11746 · Palermo & Online</p>
                     <h1 class="text-6xl md:text-7xl leading-[1.1] tracking-tight text-balance">Nutrición que impulsa su rendimiento ejecutivo.</h1>
                     <p class="text-lg opacity-90 max-w-lg">Transforme su energía y claridad mental. Metodología basada en ciencia para quienes no tienen tiempo que perder.</p>
                     <a href="https://wa.me/5491127136425" class="inline-block btn-cta px-10 py-5 rounded-full font-medium text-lg transition-all">Agendar Diagnóstico</a>
                 </div>
-                <div class="hero-visual">
-                    <img src="recursos/assets/bowl-veggie-hero.png" alt="Nutrición Ejecutiva" class="rounded-[40px] shadow-2xl w-full h-[500px] object-cover" onerror="this.classList.add('img-fallback')">
+                <div class="img-container rounded-[40px] shadow-2xl h-[500px]">
+                    <img src="recursos/assets/bowl-veggie-hero.png" alt="Nutrición Ejecutiva" class="w-full h-full object-cover">
                 </div>
             </div>
         </section>
 
         <section class="py-24 px-6 bg-[#EFECE4]">
             <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
-                <div class="impact-visual order-2 lg:order-1">
-                    <img src="recursos/assets/ejecutivo-oficina-foco.jpg" alt="Foco Ejecutivo" class="rounded-[34px] w-full shadow-lg h-[400px] object-cover" onerror="this.classList.add('img-fallback')">
+                <div class="img-container rounded-[34px] shadow-lg h-[400px] order-2 lg:order-1">
+                    <img src="recursos/assets/ejecutivo-oficina-foco.jpg" alt="Foco Ejecutivo" class="w-full h-full object-cover">
                 </div>
-                <div class="impact-text order-1 lg:order-2 space-y-6">
+                <div class="order-1 lg:order-2 space-y-6">
                     <h2 class="text-4xl leading-[1.1]">Más allá de la dieta: gestión de su mayor activo.</h2>
                     <p class="text-lg text-pretty opacity-80">La fatiga, el estrés en reuniones y los viajes frecuentes no son inevitables. Diseñamos planes que integran microbiota y nutrición antiinflamatoria en su agenda, sin demandar horas de cocina ni sacrificios insostenibles.</p>
                 </div>
@@ -84,17 +81,19 @@
 
         <section class="py-24 px-6">
             <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
-                <div class="card-rounded p-10 flex flex-col justify-between space-y-6">
-                    <img src="recursos/assets/bowl-composicion-agenda.png" class="w-16 h-16 rounded-full object-cover" alt="Salud Intestinal" onerror="this.style.display='none'">
+                <div class="card-rounded p-10 flex flex-col space-y-6">
+                    <div class="img-container w-16 h-16 rounded-full">
+                        <img src="recursos/assets/bowl-composicion-agenda.png" class="w-full h-full object-cover" alt="Salud Intestinal">
+                    </div>
                     <h3 class="text-2xl">Salud Intestinal</h3>
                     <p class="text-sm opacity-70">El eje intestino-cerebro optimizado para una toma de decisiones más clara y menos reactiva.</p>
                 </div>
-                <div class="card-rounded p-10 flex flex-col justify-between space-y-6">
+                <div class="card-rounded p-10 flex flex-col space-y-6">
                     <div class="w-16 h-16 rounded-full bg-[#9AA189] flex items-center justify-center text-white font-bold text-xl">N</div>
                     <h3 class="text-2xl">Nutrición Antiinflamatoria</h3>
                     <p class="text-sm opacity-70">Protocolos específicos para reducir el cansancio físico y mental derivado del entorno profesional.</p>
                 </div>
-                <div class="card-rounded p-10 flex flex-col justify-between space-y-6">
+                <div class="card-rounded p-10 flex flex-col space-y-6">
                     <div class="w-16 h-16 rounded-full bg-[#2F3E2E] flex items-center justify-center text-white font-bold text-xl">A</div>
                     <h3 class="text-2xl">Ejecución en Agenda</h3>
                     <p class="text-sm opacity-70">Adaptación real para CABA y Zona Norte. Consultorio en Av. Santa Fe 3288 (frente a Alto Palermo) o modalidad Online. (Atención a afiliados Medifé).</p>
@@ -121,33 +120,8 @@
     </main>
 
     <script>
-        const lenis = new Lenis({ duration: 1.2, smoothTouch: true });
-        function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
-        requestAnimationFrame(raf);
-
+        // Scroll natural sin suavizado pesado
         gsap.registerPlugin(ScrollTrigger);
-
-        const mm = gsap.matchMedia();
-
-        mm.add("(min-width: 768px)", () => {
-            gsap.from(".hero-content", { opacity: 0, x: -50, duration: 1, ease: "power3.out" });
-            gsap.from(".hero-visual", { opacity: 0, x: 50, duration: 1, ease: "power3.out" });
-
-            gsap.from(".card-rounded", { 
-                scrollTrigger: { trigger: ".card-rounded", start: "top 85%" },
-                opacity: 0, y: 50, duration: 0.8, stagger: 0.15, ease: "power2.out" 
-            });
-
-            gsap.to(".impact-visual img", {
-                scrollTrigger: { trigger: ".impact-visual", scrub: true },
-                yPercent: 10,
-                ease: "none"
-            });
-        });
-
-        mm.add("(max-width: 767px)", () => {
-            gsap.from(".hero-content", { opacity: 0, y: 30, duration: 1 });
-        });
     </script>
 </body>
 </html>
