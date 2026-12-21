@@ -6,7 +6,6 @@
     <title>Lic. Fiorela Caffarenghi | Nutrición de Alto Rendimiento</title>
     <meta name="description" content="Nutrición estratégica y antiinflamatoria para ejecutivos. Optimización de energía y rendimiento mental. Presencial en Palermo y Online.">
     
-    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -33,52 +32,54 @@
         }
         body { background-color: var(--bg-crema); font-family: 'Plus Jakarta Sans', sans-serif; color: #2B2118; overflow-x: hidden; }
         h1, h2, h3 { font-family: 'Fraunces', serif; }
-        .bg-olive { background-color: var(--verde-oliva); }
-        .text-pretty { text-wrap: pretty; }
-        .text-balance { text-wrap: balance; }
-        .btn-cta { background-color: var(--verde-oscuro); color: var(--texto-claro); transition: all 0.3s ease; }
-        .btn-cta:hover { background-color: #6F7858; transform: translateY(-2px); }
-        .card-rounded { background-color: #F7F5F0; border-radius: 34px; border: 1px solid rgba(0,0,0,0.05); }
+        
+        .transition-all { transition: all 0.3s ease-out; }
+        .btn-cta { background-color: var(--verde-oscuro); color: var(--texto-claro); }
+        .btn-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(47, 62, 46, 0.2); }
+        .btn-cta:active { transform: scale(0.98); }
+        
+        .card-rounded { background-color: #F7F5F0; border-radius: 34px; border: 1px solid rgba(0,0,0,0.05); transition: all 0.3s ease-out; }
+        .card-rounded:hover { transform: translateY(-4px); border-color: rgba(154, 161, 137, 0.4); }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+        }
     </style>
 </head>
 <body>
 
-    <!-- Header -->
     <header class="fixed w-full z-50 px-8 py-6 flex justify-between items-center mix-blend-difference text-white">
-        <div class="text-xs tracking-[0.2em] uppercase">Lic. Fiorela Caffarenghi</div>
-        <a href="https://linktr.ee/fiorela.nutricion" class="text-xs border-b border-white pb-0.5">Linktree</a>
+        <div class="text-xs tracking-[0.2em] uppercase font-medium">Lic. Fiorela Caffarenghi</div>
+        <a href="https://linktr.ee/fiorela.nutricion" class="text-xs border-b border-white pb-0.5 hover:opacity-70 transition-all">Linktree</a>
     </header>
 
     <main>
-        <!-- Hero -->
-        <section class="bg-olive min-h-screen flex flex-col justify-center px-6 pt-24 pb-12 text-white">
+        <section class="bg-[#9AA189] min-h-screen flex flex-col justify-center px-6 pt-24 pb-12 text-[#F5F2EB]">
             <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
-                <div class="space-y-8">
+                <div class="hero-content space-y-8">
                     <p class="text-sm uppercase tracking-[0.2em] opacity-80">UBA | MN 11746 · Palermo & Online</p>
                     <h1 class="text-6xl md:text-7xl leading-[1.1] tracking-tight text-balance">Nutrición que impulsa su rendimiento ejecutivo.</h1>
                     <p class="text-lg opacity-90 max-w-lg">Transforme su energía y claridad mental. Metodología basada en ciencia para quienes no tienen tiempo que perder.</p>
-                    <a href="https://wa.me/5491127136425" class="inline-block btn-cta px-10 py-5 rounded-full font-medium text-lg">Agendar Diagnóstico</a>
+                    <a href="https://wa.me/5491127136425" class="inline-block btn-cta px-10 py-5 rounded-full font-medium text-lg transition-all">Agendar Diagnóstico</a>
                 </div>
-                <div class="relative">
+                <div class="hero-visual">
                     <img src="assets/bowl-veggie-hero.png" alt="Nutrición Ejecutiva" class="rounded-[40px] shadow-2xl w-full h-auto object-cover max-h-[500px]" onerror="this.style.display='none'; this.parentElement.style.background='#6F7858'; this.parentElement.style.minHeight='400px'; this.parentElement.style.borderRadius='40px';">
                 </div>
             </div>
         </section>
 
-        <!-- Impacto Agenda -->
         <section class="py-24 px-6 bg-[#EFECE4]">
             <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
-                <div class="order-2 lg:order-1">
+                <div class="impact-visual order-2 lg:order-1">
                     <img src="assets/ejecutivo-oficina-foco.jpg" alt="Foco Ejecutivo" class="rounded-[34px] w-full shadow-lg" onerror="this.style.display='none'; this.parentElement.style.background='#C8B89A'; this.parentElement.style.minHeight='400px'; this.parentElement.style.borderRadius='34px';">
                 </div>
-                <div class="order-1 lg:order-2 space-y-6">
+                <div class="impact-text order-1 lg:order-2 space-y-6">
                     <h2 class="text-4xl leading-[1.1]">Más allá de la dieta: gestión de su mayor activo.</h2>
                     <p class="text-lg text-pretty opacity-80">La fatiga, el estrés en reuniones y los viajes frecuentes no son inevitables. Diseñamos planes que integran microbiota y nutrición antiinflamatoria en su agenda, sin demandar horas de cocina ni sacrificios insostenibles.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Pilares -->
         <section class="py-24 px-6">
             <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
                 <div class="card-rounded p-10 flex flex-col justify-between space-y-6">
@@ -97,15 +98,14 @@
             </div>
         </section>
 
-        <!-- Footer -->
         <footer class="bg-[#2B2118] text-[#F5F2EB] py-24 px-8">
             <div class="max-w-4xl mx-auto">
                 <div class="border-b border-[#C8B89A] pb-12 mb-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
                     <h2 class="text-4xl text-[#C8B89A]">Tomemos acción.</h2>
                     <div class="flex gap-6">
-                        <a href="https://wa.me/5491127136425" class="text-sm hover:underline">WhatsApp</a>
-                        <a href="mailto:lic.caffarenghi@gmail.com" class="text-sm hover:underline">Correo</a>
-                        <a href="https://instagram.com/fiorela.nutricion" class="text-sm hover:underline">Instagram</a>
+                        <a href="https://wa.me/5491127136425" class="text-sm hover:text-[#C8B89A] transition-all">WhatsApp</a>
+                        <a href="mailto:lic.caffarenghi@gmail.com" class="text-sm hover:text-[#C8B89A] transition-all">Correo</a>
+                        <a href="https://instagram.com/fiorela.nutricion" class="text-sm hover:text-[#C8B89A] transition-all">Instagram</a>
                     </div>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 text-xs opacity-60">
@@ -117,18 +117,37 @@
     </main>
 
     <script>
-        const lenis = new Lenis();
+        // Smooth scroll
+        const lenis = new Lenis({ duration: 1.2, smoothTouch: true });
         function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
         requestAnimationFrame(raf);
 
+        // GSAP Animations
         gsap.registerPlugin(ScrollTrigger);
-        
-        let mm = gsap.matchMedia();
+
+        const mm = gsap.matchMedia();
+
         mm.add("(min-width: 768px)", () => {
+            // Hero
+            gsap.from(".hero-content", { opacity: 0, x: -50, duration: 1, ease: "power3.out" });
+            gsap.from(".hero-visual", { opacity: 0, x: 50, duration: 1, ease: "power3.out" });
+
+            // Scroll reveal
             gsap.from(".card-rounded", { 
                 scrollTrigger: { trigger: ".card-rounded", start: "top 85%" },
-                opacity: 0, y: 30, duration: 0.8, stagger: 0.15 
+                opacity: 0, y: 50, duration: 0.8, stagger: 0.2, ease: "power2.out" 
             });
+
+            // Parallax image
+            gsap.to(".impact-visual img", {
+                scrollTrigger: { trigger: ".impact-visual", scrub: true },
+                yPercent: 10,
+                ease: "none"
+            });
+        });
+
+        mm.add("(max-width: 767px)", () => {
+            gsap.from(".hero-content", { opacity: 0, y: 30, duration: 1 });
         });
     </script>
 </body>
