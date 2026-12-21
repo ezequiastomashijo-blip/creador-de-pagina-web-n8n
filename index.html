@@ -41,6 +41,8 @@
         .card-rounded { background-color: #F7F5F0; border-radius: 34px; border: 1px solid rgba(0,0,0,0.05); transition: all 0.3s ease-out; }
         .card-rounded:hover { transform: translateY(-4px); border-color: rgba(154, 161, 137, 0.4); }
 
+        .img-fallback { background-color: var(--verde-oliva); display: flex; align-items: center; justify-content: center; }
+
         @media (prefers-reduced-motion: reduce) {
             * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
         }
@@ -63,7 +65,7 @@
                     <a href="https://wa.me/5491127136425" class="inline-block btn-cta px-10 py-5 rounded-full font-medium text-lg transition-all">Agendar Diagnóstico</a>
                 </div>
                 <div class="hero-visual">
-                    <img src="assets/bowl-veggie-hero.png" alt="Nutrición Ejecutiva" class="rounded-[40px] shadow-2xl w-full h-auto object-cover max-h-[500px]" onerror="this.style.display='none'; this.parentElement.style.background='#6F7858'; this.parentElement.style.minHeight='400px'; this.parentElement.style.borderRadius='40px';">
+                    <img src="recursos/assets/bowl-veggie-hero.png" alt="Nutrición Ejecutiva" class="rounded-[40px] shadow-2xl w-full h-[500px] object-cover" onerror="this.classList.add('img-fallback')">
                 </div>
             </div>
         </section>
@@ -71,7 +73,7 @@
         <section class="py-24 px-6 bg-[#EFECE4]">
             <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
                 <div class="impact-visual order-2 lg:order-1">
-                    <img src="assets/ejecutivo-oficina-foco.jpg" alt="Foco Ejecutivo" class="rounded-[34px] w-full shadow-lg" onerror="this.style.display='none'; this.parentElement.style.background='#C8B89A'; this.parentElement.style.minHeight='400px'; this.parentElement.style.borderRadius='34px';">
+                    <img src="recursos/assets/ejecutivo-oficina-foco.jpg" alt="Foco Ejecutivo" class="rounded-[34px] w-full shadow-lg h-[400px] object-cover" onerror="this.classList.add('img-fallback')">
                 </div>
                 <div class="impact-text order-1 lg:order-2 space-y-6">
                     <h2 class="text-4xl leading-[1.1]">Más allá de la dieta: gestión de su mayor activo.</h2>
@@ -83,15 +85,17 @@
         <section class="py-24 px-6">
             <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
                 <div class="card-rounded p-10 flex flex-col justify-between space-y-6">
-                    <img src="assets/bowl-composicion-agenda.png" class="w-16 h-16 rounded-full" alt="Icono" onerror="this.style.display='none'">
+                    <img src="recursos/assets/bowl-composicion-agenda.png" class="w-16 h-16 rounded-full object-cover" alt="Salud Intestinal" onerror="this.style.display='none'">
                     <h3 class="text-2xl">Salud Intestinal</h3>
                     <p class="text-sm opacity-70">El eje intestino-cerebro optimizado para una toma de decisiones más clara y menos reactiva.</p>
                 </div>
                 <div class="card-rounded p-10 flex flex-col justify-between space-y-6">
+                    <div class="w-16 h-16 rounded-full bg-[#9AA189] flex items-center justify-center text-white font-bold text-xl">N</div>
                     <h3 class="text-2xl">Nutrición Antiinflamatoria</h3>
                     <p class="text-sm opacity-70">Protocolos específicos para reducir el cansancio físico y mental derivado del entorno profesional.</p>
                 </div>
                 <div class="card-rounded p-10 flex flex-col justify-between space-y-6">
+                    <div class="w-16 h-16 rounded-full bg-[#2F3E2E] flex items-center justify-center text-white font-bold text-xl">A</div>
                     <h3 class="text-2xl">Ejecución en Agenda</h3>
                     <p class="text-sm opacity-70">Adaptación real para CABA y Zona Norte. Consultorio en Av. Santa Fe 3288 (frente a Alto Palermo) o modalidad Online. (Atención a afiliados Medifé).</p>
                 </div>
@@ -117,28 +121,23 @@
     </main>
 
     <script>
-        // Smooth scroll
         const lenis = new Lenis({ duration: 1.2, smoothTouch: true });
         function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
         requestAnimationFrame(raf);
 
-        // GSAP Animations
         gsap.registerPlugin(ScrollTrigger);
 
         const mm = gsap.matchMedia();
 
         mm.add("(min-width: 768px)", () => {
-            // Hero
             gsap.from(".hero-content", { opacity: 0, x: -50, duration: 1, ease: "power3.out" });
             gsap.from(".hero-visual", { opacity: 0, x: 50, duration: 1, ease: "power3.out" });
 
-            // Scroll reveal
             gsap.from(".card-rounded", { 
                 scrollTrigger: { trigger: ".card-rounded", start: "top 85%" },
-                opacity: 0, y: 50, duration: 0.8, stagger: 0.2, ease: "power2.out" 
+                opacity: 0, y: 50, duration: 0.8, stagger: 0.15, ease: "power2.out" 
             });
 
-            // Parallax image
             gsap.to(".impact-visual img", {
                 scrollTrigger: { trigger: ".impact-visual", scrub: true },
                 yPercent: 10,
