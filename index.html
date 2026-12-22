@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lic. Fiorela Caffarenghi | Nutrición de Alto Rendimiento</title>
-    <meta name="description" content="Nutrición estratégica y antiinflamatoria para ejecutivos. Optimización de energía y rendimiento mental. Presencial en Palermo y Online.">
+    <title>Lic. Fiorela Caffarenghi | Nutrición Ejecutiva de Alto Rendimiento</title>
+    <meta name="description" content="Nutrición personalizada para ejecutivos y líderes. Basada en evidencia, adaptada a tu agenda de alto impacto.">
     
+    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -15,112 +16,77 @@
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        crema: '#EFECE4',
+                        oliva: '#9AA189',
+                        olivaOscuro: '#6F7858',
+                        verdeProfundo: '#2F3E2E',
+                        espresso: '#2B2118',
+                        arena: '#C8B89A',
+                        claro: '#F7F5F0'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
-        :root {
-            --bg-crema: #EFECE4;
-            --verde-oliva: #9AA189;
-            --verde-oscuro: #2F3E2E;
-            --marron-espresso: #2B2118;
-            --texto-claro: #F5F2EB;
-            --accent-soft: #C8B89A;
-        }
-        body { background-color: var(--bg-crema); font-family: 'Plus Jakarta Sans', sans-serif; color: #2B2118; overflow-x: hidden; }
+        body { font-family: 'Inter', sans-serif; background-color: #EFECE4; }
         h1, h2, h3 { font-family: 'Fraunces', serif; }
-        
-        .transition-all { transition: all 0.3s ease-out; }
-        .btn-cta { background-color: var(--verde-oscuro); color: var(--texto-claro); }
-        .btn-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(47, 62, 46, 0.2); }
-        .btn-cta:active { transform: scale(0.98); }
-        
-        .card-rounded { background-color: #F7F5F0; border-radius: 34px; border: 1px solid rgba(0,0,0,0.05); }
-        .img-container { overflow: hidden; background-color: var(--verde-oliva); }
-
-        @media (prefers-reduced-motion: reduce) {
-            * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
-        }
+        .text-balance { text-wrap: balance; }
+        .text-pretty { text-wrap: pretty; }
     </style>
 </head>
-<body>
+<body class="text-espresso">
 
-    <header class="fixed w-full z-50 px-8 py-6 flex justify-between items-center mix-blend-difference text-white">
-        <div class="text-xs tracking-[0.2em] uppercase font-medium">Lic. Fiorela Caffarenghi</div>
-        <a href="https://linktr.ee/fiorela.nutricion" class="text-xs border-b border-white pb-0.5 hover:opacity-70 transition-all">Linktree</a>
+    <!-- Hero Section -->
+    <header class="relative py-24 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 animate-fade-in">
+                <span class="text-olivaOscuro font-semibold tracking-widest uppercase text-sm">Lic. Fiorela Caffarenghi | MN 11746</span>
+                <h1 class="text-5xl md:text-7xl leading-[1.1] tracking-tight text-balance">Nutrición de alto nivel para agendas exigentes.</h1>
+                <p class="text-lg text-gray-700 max-w-lg leading-relaxed text-pretty">Optimiza tu energía, foco y rendimiento mediante una estrategia nutricional diseñada para directivos que no tienen tiempo que perder.</p>
+                <a href="#contacto" class="inline-block bg-verdeProfundo text-white px-8 py-4 rounded-full font-medium transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg active:scale-[0.98]">Agendar Diagnóstico Inicial</a>
+            </div>
+            <div class="relative">
+                <img src="img/hero.png" alt="Lic. Fiorela Caffarenghi" class="rounded-[32px] shadow-2xl w-full object-cover aspect-[4/5]">
+            </div>
+        </div>
     </header>
 
-    <main>
-        <section class="bg-[#9AA189] min-h-screen flex flex-col justify-center px-6 pt-24 pb-12 text-[#F5F2EB]">
-            <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
-                <div class="space-y-8">
-                    <p class="text-sm uppercase tracking-[0.2em] opacity-80">UBA | MN 11746 · Palermo & Online</p>
-                    <h1 class="text-6xl md:text-7xl leading-[1.1] tracking-tight text-balance">Nutrición que impulsa su rendimiento ejecutivo.</h1>
-                    <p class="text-lg opacity-90 max-w-lg">Transforme su energía y claridad mental. Metodología basada en ciencia para quienes no tienen tiempo que perder.</p>
-                    <a href="https://wa.me/5491127136425" class="inline-block btn-cta px-10 py-5 rounded-full font-medium text-lg transition-all">Agendar Diagnóstico</a>
-                </div>
-                <div class="img-container rounded-[40px] shadow-2xl h-[500px]">
-                    <img src="assets/assets/bowl-veggie-hero.png" alt="Nutrición Ejecutiva" class="w-full h-full object-cover">
+    <!-- Metodología Section -->
+    <section class="py-24 bg-claro px-6">
+        <div class="max-w-4xl mx-auto text-center space-y-12">
+            <h2 class="text-4xl md:text-5xl">Metodología Basada en Resultados</h2>
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <img src="img/oficina.jpg" alt="Entorno ejecutivo" class="rounded-[24px] w-full h-full object-cover">
+                <div class="space-y-4">
+                    <h3 class="text-2xl text-olivaOscuro">Ciencia, no tendencias.</h3>
+                    <p class="leading-relaxed">Evaluaciones antropométricas ISAK 2, suplementación precisa y planes trimestrales adaptados a tus viajes, almuerzos de negocios y responsabilidades. Mi enfoque elimina la fricción para que puedas enfocarte en liderar.</p>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="py-24 px-6 bg-[#EFECE4]">
-            <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
-                <div class="img-container rounded-[34px] shadow-lg h-[400px] order-2 lg:order-1">
-                    <img src="assets/assets/ejecutivo-oficina-foco.jpg" alt="Foco Ejecutivo" class="w-full h-full object-cover">
-                </div>
-                <div class="order-1 lg:order-2 space-y-6">
-                    <h2 class="text-4xl leading-[1.1]">Más allá de la dieta: gestión de su mayor activo.</h2>
-                    <p class="text-lg text-pretty opacity-80">La fatiga, el estrés en reuniones y los viajes frecuentes no son inevitables. Diseñamos planes que integran microbiota y nutrición antiinflamatoria en su agenda, sin demandar horas de cocina ni sacrificios insostenibles.</p>
-                </div>
+    <!-- Call to Action -->
+    <section id="contacto" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto bg-verdeProfundo text-crema rounded-[40px] p-12 md:p-20 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h2 class="text-4xl md:text-6xl">Tu mejor versión comienza aquí.</h2>
+                <p class="text-arena text-lg">Sesiones 1:1 orientadas a objetivos, con seguimiento estrecho y metodología ejecutiva.</p>
             </div>
-        </section>
+            <img src="img/agenda.png" alt="Agenda ejecutiva" class="rounded-[24px] shadow-xl w-full">
+        </div>
+    </section>
 
-        <section class="py-24 px-6">
-            <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
-                <div class="card-rounded p-10 flex flex-col space-y-6">
-                    <div class="img-container w-16 h-16 rounded-full">
-                        <img src="assets/assets/bowl-composicion-agenda.png" class="w-full h-full object-cover" alt="Salud Intestinal">
-                    </div>
-                    <h3 class="text-2xl">Salud Intestinal</h3>
-                    <p class="text-sm opacity-70">El eje intestino-cerebro optimizado para una toma de decisiones más clara y menos reactiva.</p>
-                </div>
-                <div class="card-rounded p-10 flex flex-col space-y-6">
-                    <div class="w-16 h-16 rounded-full bg-[#9AA189] flex items-center justify-center text-white font-bold text-xl">N</div>
-                    <h3 class="text-2xl">Nutrición Antiinflamatoria</h3>
-                    <p class="text-sm opacity-70">Protocolos específicos para reducir el cansancio físico y mental derivado del entorno profesional.</p>
-                </div>
-                <div class="card-rounded p-10 flex flex-col space-y-6">
-                    <div class="w-16 h-16 rounded-full bg-[#2F3E2E] flex items-center justify-center text-white font-bold text-xl">A</div>
-                    <h3 class="text-2xl">Ejecución en Agenda</h3>
-                    <p class="text-sm opacity-70">Adaptación real para CABA y Zona Norte. Consultorio en Av. Santa Fe 3288 (frente a Alto Palermo) o modalidad Online. (Atención a afiliados Medifé).</p>
-                </div>
-            </div>
-        </section>
+    <!-- Footer -->
+    <footer class="py-12 border-t border-espresso/10 text-center text-sm">
+        <p class="text-espresso/60">&copy; 2026 Lic. Fiorela Caffarenghi. Todos los derechos reservados.</p>
+    </footer>
 
-        <footer class="bg-[#2B2118] text-[#F5F2EB] py-24 px-8">
-            <div class="max-w-4xl mx-auto">
-                <div class="border-b border-[#C8B89A] pb-12 mb-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
-                    <h2 class="text-4xl text-[#C8B89A]">Tomemos acción.</h2>
-                    <div class="flex gap-6">
-                        <a href="https://wa.me/5491127136425" class="text-sm hover:text-[#C8B89A] transition-all">WhatsApp</a>
-                        <a href="mailto:lic.caffarenghi@gmail.com" class="text-sm hover:text-[#C8B89A] transition-all">Correo</a>
-                        <a href="https://instagram.com/fiorela.nutricion" class="text-sm hover:text-[#C8B89A] transition-all">Instagram</a>
-                    </div>
-                </div>
-                <div class="grid md:grid-cols-2 gap-8 text-xs opacity-60">
-                    <p>Av. Santa Fe 3288, Palermo, CABA. Modalidad Online y Presencial.</p>
-                    <p class="md:text-right">© 2026 Lic. Fiorela Caffarenghi · MN 11746</p>
-                </div>
-            </div>
-        </footer>
-    </main>
-
-    <script>
-        gsap.registerPlugin(ScrollTrigger);
-    </script>
 </body>
 </html>
