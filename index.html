@@ -52,38 +52,52 @@
 <body class="text-espresso antialiased">
 
     <!-- Hero Section -->
-    <header class="relative py-14 md:py-24 px-5 md:px-6">
-        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
-            <div class="space-y-5 md:space-y-6 text-left">
+    <header class="relative py-12 md:py-20 px-5 md:px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+            <div class="md:col-span-7 space-y-5 md:space-y-6 text-left">
                 <span class="text-olivaOscuro font-semibold tracking-widest uppercase text-xs md:text-sm block">Lic. Fiorela Caffarenghi | MN 11746</span>
-                <h1 class="text-4xl sm:text-5xl md:text-7xl leading-[1.08] tracking-tight text-balance">Nutrición de alto nivel para agendas exigentes.</h1>
-                <p class="text-base md:text-lg text-gray-700 max-w-lg leading-relaxed text-pretty">Optimiza tu energía, foco y rendimiento mediante una estrategia nutricional diseñada para directivos que no tienen tiempo que perder.</p>
-                <div class="pt-2">
+                <h1 class="text-4xl sm:text-5xl md:text-7xl leading-[1.06] tracking-tight text-balance">Nutrición de alto nivel para agendas exigentes.</h1>
+                <p class="text-base md:text-lg text-gray-700 max-w-xl leading-relaxed text-pretty">Optimiza tu energía, foco y rendimiento mediante una estrategia nutricional diseñada para directivos que no tienen tiempo que perder.</p>
+                <div class="pt-2 flex flex-wrap gap-3">
                     <a href="#contacto" class="inline-block bg-verdeProfundo text-white px-7 py-3.5 md:px-8 md:py-4 rounded-full text-sm md:text-base font-medium transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg active:scale-[0.98]">Agendar Diagnóstico Inicial</a>
+                    <a href="#metodologia" class="inline-block border border-espresso/25 text-espresso px-6 py-3.5 md:py-4 rounded-full text-sm md:text-base font-medium transition-all duration-200 hover:bg-claro">Ver Metodología</a>
                 </div>
             </div>
-            <div class="relative flex justify-center">
-                <img src="agenda.png" alt="Agenda ejecutiva" class="w-4/5 md:w-full max-w-md object-contain animate-float-slow drop-shadow-2xl">
+            <div class="md:col-span-5 relative flex justify-center md:justify-start md:-mt-8 md:-ml-6">
+                <img src="agenda.png" alt="Agenda ejecutiva" class="w-11/12 md:w-full max-w-lg md:scale-110 object-contain animate-float-slow drop-shadow-2xl">
             </div>
         </div>
     </header>
 
-    <!-- Metodología Section -->
-    <section class="py-14 md:py-24 bg-claro px-5 md:px-6">
+    <!-- Metodología Section (Objeto minimalista en lugar de foto de oficina) -->
+    <section id="metodologia" class="py-14 md:py-24 bg-claro px-5 md:px-6">
         <div class="max-w-5xl mx-auto space-y-8 md:space-y-12">
             <h2 class="text-3xl md:text-5xl text-center">Metodología Basada en Resultados</h2>
-            <div class="grid grid-cols-2 gap-4 md:gap-10 items-center text-left">
-                <img src="oficina.jpg" alt="Entorno ejecutivo" class="rounded-[18px] md:rounded-[24px] w-full h-44 sm:h-64 md:h-80 object-cover shadow-md">
-                <div class="space-y-2 md:space-y-4">
-                    <h3 class="text-lg sm:text-xl md:text-2xl text-olivaOscuro leading-tight">Ciencia, no tendencias.</h3>
-                    <p class="text-xs sm:text-sm md:text-base leading-relaxed text-gray-700">Evaluaciones antropométricas ISAK 2, suplementación precisa y planes trimestrales adaptados a tus viajes, almuerzos de negocios y responsabilidades.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-10 items-center text-left">
+                <!-- Objeto minimalista: agenda y pluma ejecutiva -->
+                <div class="bg-crema rounded-[24px] p-8 flex items-center justify-center h-56 sm:h-72 md:h-80 border border-espresso/10">
+                    <svg viewBox="0 0 240 200" class="w-44 h-44 md:w-52 md:h-52 animate-float-slow" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="48" y="34" width="110" height="138" rx="14" fill="#2F3E2E"/>
+                        <rect x="62" y="48" width="82" height="110" rx="8" fill="#F7F5F0"/>
+                        <line x1="76" y1="74" x2="128" y2="74" stroke="#9AA189" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="76" y1="96" x2="120" y2="96" stroke="#C8B89A" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="76" y1="118" x2="112" y2="118" stroke="#C8B89A" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M178 48L192 62L144 134L126 142L130 122L178 48Z" fill="#6F7858"/>
+                    </svg>
+                </div>
+                <div class="space-y-3 md:space-y-4">
+                    <h3 class="text-xl md:text-2xl text-olivaOscuro leading-tight">Ciencia, no tendencias.</h3>
+                    <p class="text-sm md:text-base leading-relaxed text-gray-700">Evaluaciones antropométricas ISAK 2, suplementación precisa y planes trimestrales adaptados a tus viajes, almuerzos de negocios y responsabilidades.</p>
+                    <div class="pt-2">
+                        <a href="#pilares" class="inline-block bg-verdeProfundo text-white px-6 py-3 rounded-full text-xs md:text-sm font-medium transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">Conocer los 3 Pilares</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 3 Tarjetas de Pilares -->
-    <section class="py-14 md:py-24 px-5 md:px-6 bg-crema">
+    <!-- 3 Tarjetas de Pilares con botones -->
+    <section id="pilares" class="py-14 md:py-24 px-5 md:px-6 bg-crema">
         <div class="max-w-6xl mx-auto space-y-8 md:space-y-12">
             <div class="text-center max-w-2xl mx-auto space-y-2 md:space-y-3">
                 <span class="text-olivaOscuro font-semibold tracking-widest uppercase text-[11px] md:text-xs">Enfoque Integral</span>
@@ -92,45 +106,97 @@
 
             <div class="grid grid-cols-2 md:grid-cols-3 gap-3.5 md:gap-8">
                 <!-- Tarjeta 1 -->
-                <div class="bg-claro rounded-[20px] md:rounded-[28px] p-5 md:p-8 border border-espresso/10 space-y-2 md:space-y-4 transition-all duration-200 hover:-translate-y-1 hover:shadow-md">
-                    <span class="inline-block text-olivaOscuro font-semibold text-xs md:text-sm">01</span>
-                    <h3 class="text-lg md:text-2xl text-verdeProfundo leading-snug">Diagnóstico ISAK 2</h3>
-                    <p class="text-gray-700 leading-relaxed text-xs md:text-sm">Medición precisa de composición corporal y hábitos reales para objetivos claros.</p>
+                <div class="bg-claro rounded-[20px] md:rounded-[28px] p-5 md:p-8 border border-espresso/10 flex flex-col justify-between space-y-4 transition-all duration-200 hover:-translate-y-1 hover:shadow-md">
+                    <div class="space-y-2 md:space-y-3">
+                        <span class="inline-block text-olivaOscuro font-semibold text-xs md:text-sm">01</span>
+                        <h3 class="text-lg md:text-2xl text-verdeProfundo leading-snug">Diagnóstico ISAK 2</h3>
+                        <p class="text-gray-700 leading-relaxed text-xs md:text-sm">Medición precisa de composición corporal y hábitos reales para objetivos claros.</p>
+                    </div>
+                    <div>
+                        <a href="#contacto" class="inline-block bg-verdeProfundo text-white px-4 py-2 md:px-5 md:py-2.5 rounded-full text-xs font-medium hover:bg-olivaOscuro transition-colors">Reservar Evaluación</a>
+                    </div>
                 </div>
 
                 <!-- Tarjeta 2 -->
-                <div class="bg-claro rounded-[20px] md:rounded-[28px] p-5 md:p-8 border border-espresso/10 space-y-2 md:space-y-4 transition-all duration-200 hover:-translate-y-1 hover:shadow-md">
-                    <span class="inline-block text-olivaOscuro font-semibold text-xs md:text-sm">02</span>
-                    <h3 class="text-lg md:text-2xl text-verdeProfundo leading-snug">Agenda sin fricción</h3>
-                    <p class="text-gray-700 leading-relaxed text-xs md:text-sm">Estrategias prácticas para restaurantes, viajes y semanas de alta carga.</p>
+                <div class="bg-claro rounded-[20px] md:rounded-[28px] p-5 md:p-8 border border-espresso/10 flex flex-col justify-between space-y-4 transition-all duration-200 hover:-translate-y-1 hover:shadow-md">
+                    <div class="space-y-2 md:space-y-3">
+                        <span class="inline-block text-olivaOscuro font-semibold text-xs md:text-sm">02</span>
+                        <h3 class="text-lg md:text-2xl text-verdeProfundo leading-snug">Agenda sin fricción</h3>
+                        <p class="text-gray-700 leading-relaxed text-xs md:text-sm">Estrategias prácticas para restaurantes, viajes y semanas de alta carga.</p>
+                    </div>
+                    <div>
+                        <a href="#contacto" class="inline-block bg-verdeProfundo text-white px-4 py-2 md:px-5 md:py-2.5 rounded-full text-xs font-medium hover:bg-olivaOscuro transition-colors">Ver Plan de Viaje</a>
+                    </div>
                 </div>
 
                 <!-- Tarjeta 3 -->
-                <div class="col-span-2 md:col-span-1 bg-claro rounded-[20px] md:rounded-[28px] p-5 md:p-8 border border-espresso/10 space-y-2 md:space-y-4 transition-all duration-200 hover:-translate-y-1 hover:shadow-md">
-                    <span class="inline-block text-olivaOscuro font-semibold text-xs md:text-sm">03</span>
-                    <h3 class="text-lg md:text-2xl text-verdeProfundo leading-snug">Seguimiento 1:1</h3>
-                    <p class="text-gray-700 leading-relaxed text-xs md:text-sm">Acompañamiento continuo y ajustes trimestrales según tu energía, descanso y rendimiento.</p>
+                <div class="col-span-2 md:col-span-1 bg-claro rounded-[20px] md:rounded-[28px] p-5 md:p-8 border border-espresso/10 flex flex-col justify-between space-y-4 transition-all duration-200 hover:-translate-y-1 hover:shadow-md">
+                    <div class="space-y-2 md:space-y-3">
+                        <span class="inline-block text-olivaOscuro font-semibold text-xs md:text-sm">03</span>
+                        <h3 class="text-lg md:text-2xl text-verdeProfundo leading-snug">Seguimiento 1:1</h3>
+                        <p class="text-gray-700 leading-relaxed text-xs md:text-sm">Acompañamiento continuo y ajustes trimestrales según tu energía, descanso y rendimiento.</p>
+                    </div>
+                    <div>
+                        <a href="#contacto" class="inline-block bg-verdeProfundo text-white px-4 py-2 md:px-5 md:py-2.5 rounded-full text-xs font-medium hover:bg-olivaOscuro transition-colors">Solicitar Seguimiento</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Call to Action -->
+    <!-- Call to Action (Objeto fresco: vaso de agua y media naranja) -->
     <section id="contacto" class="py-14 md:py-24 px-5 md:px-6 bg-crema">
         <div class="max-w-5xl mx-auto bg-verdeProfundo text-crema rounded-[28px] md:rounded-[40px] p-7 md:p-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div class="space-y-4 md:space-y-6">
                 <h2 class="text-3xl md:text-6xl leading-tight">Tu mejor versión comienza aquí.</h2>
                 <p class="text-arena text-sm md:text-lg leading-relaxed">Sesiones 1:1 orientadas a objetivos, con seguimiento estrecho y metodología ejecutiva.</p>
+                <div class="pt-2 flex flex-wrap gap-3">
+                    <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="inline-block bg-crema text-verdeProfundo px-7 py-3.5 rounded-full text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg">Escribir por WhatsApp</a>
+                    <a href="mailto:contacto@fiorelacaffarenghi.com" class="inline-block border border-arena/50 text-crema px-6 py-3.5 rounded-full text-sm font-medium transition-all duration-200 hover:bg-white/10">Consultar por Email</a>
+                </div>
             </div>
             <div class="flex justify-center">
-                <img src="hero.png" alt="Bowl nutricional saludable" class="w-3/4 md:w-full max-w-sm object-contain animate-float-slow drop-shadow-2xl">
+                <!-- Objeto fresco: vaso de agua y media naranja -->
+                <svg viewBox="0 0 240 200" class="w-48 h-48 md:w-64 md:h-64 animate-float-slow drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M58 46H134L124 166C123 172 118 176 112 176H80C74 176 69 172 68 166L58 46Z" fill="#F7F5F0" fill-opacity="0.9"/>
+                    <path d="M62 86H130L124 166C123 172 118 176 112 176H80C74 176 69 172 68 166L62 86Z" fill="#9AA189" fill-opacity="0.55"/>
+                    <circle cx="168" cy="142" r="32" fill="#E07A38"/>
+                    <circle cx="168" cy="142" r="24" fill="#F7C26B"/>
+                    <line x1="168" y1="118" x2="168" y2="166" stroke="#E07A38" stroke-width="2"/>
+                    <line x1="144" y1="142" x2="192" y2="142" stroke="#E07A38" stroke-width="2"/>
+                </svg>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="py-10 md:py-12 border-t border-espresso/10 text-center text-xs md:text-sm bg-crema px-5">
-        <p class="text-espresso/60">&copy; 2026 Lic. Fiorela Caffarenghi. Todos los derechos reservados.</p>
+    <!-- Footer con datos de la nutricionista y redes sociales -->
+    <footer class="py-12 md:py-14 border-t border-espresso/10 bg-claro px-5 md:px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-start text-left">
+            <div class="space-y-2">
+                <h3 class="text-xl text-verdeProfundo font-semibold">Lic. Fiorela Caffarenghi</h3>
+                <p class="text-xs md:text-sm text-olivaOscuro font-medium">Nutrición Ejecutiva · MN 11746</p>
+                <p class="text-xs text-gray-600 leading-relaxed">Atención presencial y online enfocada en energía, rendimiento cognitivo y hábitos sostenibles.</p>
+            </div>
+
+            <div class="space-y-2 text-xs md:text-sm text-gray-700">
+                <p class="font-semibold text-espresso uppercase tracking-wider text-xs">Contacto</p>
+                <p>Email: contacto@fiorelacaffarenghi.com</p>
+                <p>Modalidad: Consultorio &amp; Remoto</p>
+            </div>
+
+            <div class="space-y-3">
+                <p class="font-semibold text-espresso uppercase tracking-wider text-xs">Redes Sociales</p>
+                <div class="flex flex-wrap gap-2.5">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-crema border border-espresso/15 text-xs font-medium text-espresso hover:bg-verdeProfundo hover:text-white transition-colors">Instagram</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-crema border border-espresso/15 text-xs font-medium text-espresso hover:bg-verdeProfundo hover:text-white transition-colors">LinkedIn</a>
+                    <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-verdeProfundo text-white text-xs font-medium hover:bg-olivaOscuro transition-colors">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto mt-10 pt-6 border-t border-espresso/10 text-center text-xs text-espresso/60">
+            <p>&copy; 2026 Lic. Fiorela Caffarenghi. Todos los derechos reservados.</p>
+        </div>
     </footer>
 
 </body>
