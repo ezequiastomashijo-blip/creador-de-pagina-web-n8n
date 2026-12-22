@@ -39,6 +39,14 @@
         h1, h2, h3 { font-family: 'Fraunces', serif; }
         .text-balance { text-wrap: balance; }
         .text-pretty { text-wrap: pretty; }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float-slow {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
     </style>
 </head>
 <body class="text-espresso antialiased">
@@ -55,7 +63,7 @@
                 </div>
             </div>
             <div class="relative flex justify-center">
-                <img src="agenda.png" alt="Agenda ejecutiva" class="w-4/5 md:w-full max-w-md object-contain mix-blend-multiply drop-shadow-2xl">
+                <img src="agenda.png" alt="Agenda ejecutiva" class="w-4/5 md:w-full max-w-md object-contain animate-float-slow drop-shadow-2xl">
             </div>
         </div>
     </header>
@@ -115,7 +123,7 @@
                 <p class="text-arena text-sm md:text-lg leading-relaxed">Sesiones 1:1 orientadas a objetivos, con seguimiento estrecho y metodología ejecutiva.</p>
             </div>
             <div class="flex justify-center">
-                <img src="hero.png" alt="Bowl nutricional saludable" class="w-3/4 md:w-full max-w-sm object-contain mix-blend-multiply drop-shadow-2xl">
+                <img src="hero.png" alt="Bowl nutricional saludable" class="w-3/4 md:w-full max-w-sm object-contain animate-float-slow drop-shadow-2xl">
             </div>
         </div>
     </section>
