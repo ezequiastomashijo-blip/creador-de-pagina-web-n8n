@@ -33,7 +33,7 @@
 
         @keyframes floatSlow {
             0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
+            50% { transform: translateY(-8px); }
         }
         .animate-float-slow {
             animation: floatSlow 5.5s ease-in-out infinite;
@@ -41,8 +41,8 @@
 
         .reveal {
             opacity: 0;
-            transform: translateY(28px);
-            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+            transform: translateY(24px);
+            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
             will-change: opacity, transform;
         }
         .reveal.is-visible {
@@ -91,9 +91,9 @@
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-5 relative flex justify-center md:justify-start md:-mt-8 md:-ml-8">
-                <div class="parallax-item" data-speed="-0.14">
-                    <img src="agenda.png" alt="Agenda ejecutiva" class="w-11/12 md:w-full max-w-lg md:scale-110 object-contain animate-float-slow drop-shadow-2xl">
+            <div class="md:col-span-5 relative flex justify-center items-center">
+                <div class="parallax-item flex justify-center w-full" data-speed="-0.06">
+                    <img src="agenda.png" alt="Agenda ejecutiva" class="w-64 sm:w-80 md:w-full max-w-md object-contain animate-float-slow drop-shadow-2xl mx-auto">
                 </div>
             </div>
         </div>
@@ -104,9 +104,9 @@
         <div class="max-w-5xl mx-auto space-y-10 md:space-y-14">
             <h2 class="text-3xl md:text-5xl text-center reveal">Metodología Basada en Resultados</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-12 items-center text-left">
-                <div class="reveal bg-crema rounded-[24px] p-8 flex items-center justify-center h-60 sm:h-72 md:h-80 border border-espresso/10 overflow-hidden">
-                    <div class="parallax-item" data-speed="0.08">
-                        <svg viewBox="0 0 240 200" class="w-44 h-44 md:w-52 md:h-52 animate-float-slow" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="reveal bg-crema rounded-[24px] p-6 sm:p-8 flex items-center justify-center h-60 sm:h-72 md:h-80 border border-espresso/10 overflow-hidden">
+                    <div class="parallax-item flex items-center justify-center" data-speed="0.04">
+                        <svg viewBox="0 0 240 200" class="w-40 h-40 sm:w-48 sm:h-48 md:w-52 md:h-52 animate-float-slow" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect x="48" y="34" width="110" height="138" rx="14" fill="#2F3E2E"/>
                             <rect x="62" y="48" width="82" height="110" rx="8" fill="#F7F5F0"/>
                             <line x1="76" y1="74" x2="128" y2="74" stroke="#9AA189" stroke-width="4" stroke-linecap="round"/>
@@ -176,22 +176,22 @@
 
     <!-- Cierre / Call to Action -->
     <section id="contacto" class="py-16 md:py-28 px-5 md:px-6 bg-crema overflow-hidden">
-        <div class="max-w-5xl mx-auto bg-verdeProfundo text-crema rounded-[28px] md:rounded-[40px] p-8 md:p-20 grid grid-cols-1 md:grid-cols-2 gap-10 items-center reveal">
-            <div class="space-y-5">
-                <h2 class="text-3xl md:text-6xl leading-tight">Tu mejor versión comienza aquí.</h2>
+        <div class="max-w-5xl mx-auto bg-verdeProfundo text-crema rounded-[28px] md:rounded-[40px] p-7 sm:p-10 md:p-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 items-center reveal">
+            <div class="relative z-10 space-y-5">
+                <h2 class="text-3xl sm:text-4xl md:text-6xl leading-tight">Tu mejor versión comienza aquí.</h2>
                 <p class="text-arena text-sm md:text-lg leading-relaxed">Sesiones 1:1 orientadas a energía, inflamación, microbiota y rendimiento ejecutivo con seguimiento estrecho.</p>
                 <div class="pt-2 flex flex-wrap gap-3">
-                    <button type="button" data-open-modal class="inline-block bg-crema text-verdeProfundo px-7 py-3.5 rounded-full text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg">
+                    <button type="button" data-open-modal class="inline-block bg-crema text-verdeProfundo px-6 py-3.5 rounded-full text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg">
                         Evaluar si Califico
                     </button>
-                    <a href="mailto:lic.caffarenghi@gmail.com" class="inline-block border border-arena/50 text-crema px-6 py-3.5 rounded-full text-sm font-medium transition-all duration-200 hover:bg-white/10">
+                    <a href="mailto:lic.caffarenghi@gmail.com" class="inline-block border border-arena/50 text-crema px-5 py-3.5 rounded-full text-sm font-medium transition-all duration-200 hover:bg-white/10">
                         Consultar por Email
                     </a>
                 </div>
             </div>
-            <div class="flex justify-center">
-                <div class="parallax-item" data-speed="-0.08">
-                    <svg viewBox="0 0 240 200" class="w-48 h-48 md:w-64 md:h-64 animate-float-slow drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <div class="relative z-0 flex justify-center items-center py-2">
+                <div class="flex items-center justify-center">
+                    <svg viewBox="0 0 240 200" class="w-40 h-40 sm:w-48 sm:h-48 md:w-64 md:h-64 animate-float-slow drop-shadow-2xl mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M58 46H134L124 166C123 172 118 176 112 176H80C74 176 69 172 68 166L58 46Z" fill="#F7F5F0" fill-opacity="0.9"/>
                         <path d="M62 86H130L124 166C123 172 118 176 112 176H80C74 176 69 172 68 166L62 86Z" fill="#9AA189" fill-opacity="0.55"/>
                         <circle cx="168" cy="142" r="32" fill="#E07A38"/>
@@ -264,9 +264,11 @@
                     </select>
                 </div>
                 <button id="btn-enviar" type="submit" class="w-full bg-verdeProfundo text-white py-3 rounded-full font-medium hover:bg-olivaOscuro transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
-                    Evaluar
+                    Evaluar y Guardar
                 </button>
             </form>
+
+            <p id="estado-envio" class="hidden text-xs text-olivaOscuro"></p>
 
             <div id="resultado-califica" class="hidden p-4 rounded-2xl bg-crema border border-verdeProfundo/30 space-y-3">
                 <p class="text-sm font-semibold text-verdeProfundo">¡Calificás para el programa ejecutivo!</p>
@@ -283,6 +285,8 @@
 
     <script>
         const WHATSAPP_NUMBER = "5491127136425";
+        // Pegá aquí la URL de implementación de tu Google Apps Script para guardar en la planilla
+        const SHEETS_WEBHOOK_URL = "";
 
         const observer = new IntersectionObserver((entries) => {
             entries.forEach((entry) => {
@@ -313,14 +317,25 @@
         const modal = document.getElementById("modal-filtro");
         const closeBtn = document.getElementById("close-modal");
         const form = document.getElementById("form-calificacion");
+        const btnEnviar = document.getElementById("btn-enviar");
+        const estadoEnvio = document.getElementById("estado-envio");
         const boxCalifica = document.getElementById("resultado-califica");
         const boxNoCalifica = document.getElementById("resultado-no-califica");
         const linkWhatsapp = document.getElementById("link-whatsapp");
+
+        let enviando = false;
+        let ultimaHuella = "";
+        let ultimoEnvioTs = 0;
 
         function resetearModal() {
             form.reset();
             boxCalifica.classList.add("hidden");
             boxNoCalifica.classList.add("hidden");
+            estadoEnvio.classList.add("hidden");
+            estadoEnvio.textContent = "";
+            btnEnviar.disabled = false;
+            btnEnviar.textContent = "Evaluar y Guardar";
+            enviando = false;
         }
 
         document.querySelectorAll("[data-open-modal]").forEach((btn) => {
@@ -335,23 +350,67 @@
             if (e.target === modal) modal.classList.remove("open");
         });
 
-        form.addEventListener("submit", (e) => {
+        async function enviarAPlanilla(payload) {
+            if (!SHEETS_WEBHOOK_URL) return;
+            await fetch(SHEETS_WEBHOOK_URL, {
+                method: "POST",
+                mode: "no-cors",
+                headers: { "Content-Type": "text/plain;charset=utf-8" },
+                body: JSON.stringify(payload)
+            });
+        }
+
+        form.addEventListener("submit", async (e) => {
             e.preventDefault();
+            if (enviando) return;
+
             const nombre = document.getElementById("nombre").value.trim();
             const rol = document.getElementById("rol").value;
             const compromiso = document.getElementById("compromiso").value;
+            const huella = `${nombre.toLowerCase()}|${rol}|${compromiso}`;
+            const ahora = Date.now();
 
+            if (huella === ultimaHuella && (ahora - ultimoEnvioTs) < 30000) {
+                estadoEnvio.textContent = "Ya registramos este envío hace unos segundos.";
+                estadoEnvio.classList.remove("hidden");
+                return;
+            }
+
+            enviando = true;
+            btnEnviar.disabled = true;
+            btnEnviar.textContent = "Guardando...";
             boxCalifica.classList.add("hidden");
             boxNoCalifica.classList.add("hidden");
+            estadoEnvio.classList.add("hidden");
 
-            if ((rol === "ejecutivo" || rol === "profesional") && compromiso === "si") {
-                const msg = encodeURIComponent(
-                    `Hola Lic. Fiorela, completé la evaluación en la web. Soy ${nombre} y me gustaría consultar por el diagnóstico nutricional ejecutivo (inflamación, microbiota y rendimiento).`
-                );
-                linkWhatsapp.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
-                boxCalifica.classList.remove("hidden");
-            } else {
-                boxNoCalifica.classList.remove("hidden");
+            const califica = (rol === "ejecutivo" || rol === "profesional") && compromiso === "si";
+
+            try {
+                await enviarAPlanilla({ nombre, rol, compromiso, califica });
+                ultimaHuella = huella;
+                ultimoEnvioTs = ahora;
+
+                if (SHEETS_WEBHOOK_URL) {
+                    estadoEnvio.textContent = "Guardado en la planilla.";
+                    estadoEnvio.classList.remove("hidden");
+                }
+
+                if (califica) {
+                    const msg = encodeURIComponent(
+                        `Hola Lic. Fiorela, completé la evaluación en la web. Soy ${nombre} y me gustaría consultar por el diagnóstico nutricional ejecutivo (inflamación, microbiota y rendimiento).`
+                    );
+                    linkWhatsapp.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+                    boxCalifica.classList.remove("hidden");
+                } else {
+                    boxNoCalifica.classList.remove("hidden");
+                }
+            } catch (err) {
+                estadoEnvio.textContent = "No se pudo guardar en la planilla. Intentá de nuevo.";
+                estadoEnvio.classList.remove("hidden");
+            } finally {
+                enviando = false;
+                btnEnviar.disabled = false;
+                btnEnviar.textContent = "Evaluar y Guardar";
             }
         });
     </script>
